@@ -1,0 +1,9 @@
+.env
+*.class
+target/
+*.jar
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
